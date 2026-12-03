@@ -2,11 +2,15 @@ PayFlow — Enterprise Payment Processing Platform
 
 A production-style digital banking and payment processing backend built with Python, FastAPI, PostgreSQL, Kafka, Redis, and Celery.
 
-""Python" (https://img.shields.io/badge/Python-3.11+-blue.svg)" (https://www.python.org/)
-""FastAPI" (https://img.shields.io/badge/FastAPI-0.110.0-009688.svg)" (https://fastapi.tiangolo.com/)
-""PostgreSQL" (https://img.shields.io/badge/Database-PostgreSQL-336791.svg)" (https://www.postgresql.org/)
-""Docker" (https://img.shields.io/badge/Container-Docker-2496ED.svg)" (https://www.docker.com/)
-""Architecture" (https://img.shields.io/badge/Architecture-Event--Driven-purple.svg)" (https://kafka.apache.org/)
+<p align="center">
+  <img src="https://raw.githubusercontent.com/ManibalaSinha/ENTERPRISE-TRANSACTION-PLATFORM/main/backend/app/assets/cloudshell.png" width="600" />
+  <img src="https://raw.githubusercontent.com/ManibalaSinha/ENTERPRISE-TRANSACTION-PLATFORM/main/backend/app/assets/PaymentFlow.png" width="600" />
+  <img src="https://raw.githubusercontent.com/ManibalaSinha/ENTERPRISE-TRANSACTION-PLATFORM/main/backend/app/assets/InitiatePayment.png" width="600" />
+  <img src="https://raw.githubusercontent.com/ManibalaSinha/ENTERPRISE-TRANSACTION-PLATFORM/main/backend/app/assets/userDetails.png" width="600" />
+  <img src="https://raw.githubusercontent.com/ManibalaSinha/ENTERPRISE-TRANSACTION-PLATFORM/main/backend/app/assets/RetrievedData.png" width="600" />
+  <img src="https://raw.githubusercontent.com/ManibalaSinha/ENTERPRISE-TRANSACTION-PLATFORM/main/backend/app/assets/RetrievingUrl.png" width="600" />
+</p>
+
 
 ---
 
