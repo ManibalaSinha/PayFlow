@@ -1,5 +1,4 @@
 from pydantic_settings import BaseSettings
-print(BaseSettings)
 from pathlib import Path
 from dotenv import load_dotenv
 import os
